@@ -17,7 +17,7 @@ On Windows:
 
 ```bash
 gcc main.c -o calculator.exe
-.`\calculator.exe
+.\calculator.exe
 ```
 
 On Linux or macOS:
@@ -35,11 +35,7 @@ Enter an expression (e.g. 12 + 5): 12 + 5
 Result: 17.00
 ```
 
-The input should be in this format:
-
-```text
-number operator number
-```
+The input should be in this format: `number operator number`.
 
 For example: `8.5 * 2` or `10 / 4`.
 
