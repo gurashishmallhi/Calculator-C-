@@ -1,46 +1,30 @@
 # Calculator in C
 
-A small command-line calculator written in C. It reads one arithmetic expression and evaluates it using a `switch` statement.
+This is a small calculator program I use to practise C. It takes an expression with two numbers and an operator, then prints the answer.
 
-## Features
+## What it can do
 
-- Addition (`+`), subtraction (`-`), multiplication (`*`), and division (`/`)
-- Decimal number support
-- Input validation, including rejection of extra text
-- Division-by-zero protection
-- Error handling for non-finite numbers and results
+- Add, subtract, multiply and divide
+- Work with decimal numbers
+- Show an error for invalid input
+- Prevent division by zero
 
-## Requirements
+## Run it
 
-- GCC or another C compiler that supports the C standard library
-- A terminal or command prompt
+You need GCC installed.
 
-## Build
-
-From the repository directory:
+On Windows:
 
 ```bash
-gcc -std=c11 -Wall -Wextra -pedantic main.c -o calculator
+gcc main.c -o calculator.exe
+.`\calculator.exe
 ```
 
-On Windows, create an executable with:
+On Linux or macOS:
 
 ```bash
-gcc -std=c11 -Wall -Wextra -pedantic main.c -o calculator.exe
-```
-
-## Run
-
-Linux/macOS:
-
-```bash
+gcc main.c -o calculator
 ./calculator
-```
-
-Windows:
-
-```bash
-calculator.exe
 ```
 
 ## Example
@@ -51,22 +35,23 @@ Enter an expression (e.g. 12 + 5): 12 + 5
 Result: 17.00
 ```
 
-Other valid examples include `8.5 * 2`, `10 / 4`, and `9 - 3`.
-
-## Concepts practiced
-
-- Variables and the `double` data type
-- Reading and validating input with `fgets` and `sscanf`
-- Conditional logic and `switch` statements
-- Arithmetic operators
-- Error handling
-- Character checks with `ctype.h`
-
-## Project structure
+The input should be in this format:
 
 ```text
-Calculator-C-/
-├── main.c
-├── README.md
-└── .gitignore
+number operator number
 ```
+
+For example: `8.5 * 2` or `10 / 4`.
+
+## C topics used
+
+- Variables and `double`
+- `switch` statements
+- Reading input with `fgets`
+- Checking input with `sscanf`
+- Basic error handling
+
+## Files
+
+- `main.c` - calculator code
+- `.gitignore` - files Git should ignore
